@@ -1,0 +1,4 @@
+text
+Hospital A, General
+Clinic B, Primary
+Lab C, Diagnostic
